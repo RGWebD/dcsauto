@@ -1,0 +1,27 @@
+# DC's Auto & Powdercoating
+
+> D.C.'s Auto ("DC's Auto & Powdercoating") is a powder coating shop, auto repair shop and used vehicle, boat and RV dealer at 12281 Hwy 105 E, Conroe, TX 77306, in Cut and Shoot, Texas (Montgomery County). In business since 1991. Rated 4.4/5 from 17 Google reviews.
+
+## Contact
+- Phone: (936) 756-6680
+- Call or text: (936) 499-7318
+- Address: 12281 Hwy 105 E, Conroe, TX 77306
+- Hours: Monday, Wednesday, Thursday, Friday 9:00 AM–5:00 PM. Closed Tuesday, Saturday and Sunday.
+- Facebook: https://www.facebook.com/dcsauto1/
+- Google Maps: https://www.google.com/maps?cid=7090299197100011635
+
+## Services
+- [Custom Powder Coating](https://rgwebd.github.io/dcsauto/powder-coating.html): Durable, chip-resistant finishes on wheels, frames, bumpers, brackets, patio furniture and shop equipment. Hundreds of colors and textures, from gloss black to candy and metallic. Includes: Wheels & rims, Engine and suspension parts, Valve covers & brackets, Bumpers, Trailer & frame components, Patio furniture, Furniture and fabrication work, Shop equipment.
+- [Auto Repair & Service](https://rgwebd.github.io/dcsauto/auto-repair.html): Straight-talking mechanical work from a shop that has kept Conroe on the road since 1991. Diagnostics, repairs and maintenance without the dealership runaround. Includes: Diagnostics, Brakes & suspension, Engine and drivetrain repair, Electrical problems, Old-school and late-model motors, General maintenance.
+- [Auto, Boat & RV Sales](https://rgwebd.github.io/dcsauto/sales.html): Clean, shop-inspected vehicles and boats. Everything on the lot gets looked over by the same people who do the repairs. Includes: Used cars & trucks, Boats & boat accessories, RVs, Jet skis & personal watercraft, Trailers, Aftermarket items.
+
+## Pages
+- [Home](https://rgwebd.github.io/dcsauto/)
+- [Powder coating](https://rgwebd.github.io/dcsauto/powder-coating.html)
+- [Auto repair](https://rgwebd.github.io/dcsauto/auto-repair.html)
+- [Vehicle sales](https://rgwebd.github.io/dcsauto/sales.html)
+- [Our work (photos)](https://rgwebd.github.io/dcsauto/gallery.html)
+- [Reviews](https://rgwebd.github.io/dcsauto/reviews.html)
+- [Contact & quotes](https://rgwebd.github.io/dcsauto/contact.html)
+
+This website is a design preview by RGWebD.
